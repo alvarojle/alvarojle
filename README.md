@@ -7,7 +7,7 @@
 
 Soy un **Desarrollador Backend** que construye APIs, servicios e integraciones para productos que viven en producción. Mantengo cerca tres preguntas fundamentales: qué regla de negocio se protege, qué contrato consume el frontend, y qué puede fallar cuando el sistema ya está productivo.
 
-Actualmente trabajo a tiempo completo en **GATO / Contigo**, y estudio Ingeniería de Sistemas en la Universidad Nacional Tecnológica de Lima Sur.
+Actualmente trabajo a medio tiempo en **GATO / Contigo**, y estudio Ingeniería de Sistemas en la Universidad Nacional Tecnológica de Lima Sur.
 
 <p align="left">
   <a href="https://linkedin.com/in/aleonestrella">
