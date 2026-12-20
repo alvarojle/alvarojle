@@ -18,10 +18,10 @@ I build backend services, payment integrations, event-driven APIs, and internal 
 
 ### Open Source Tools
 
-| Repository | Stack | What it solves |
-| :--- | :--- | :--- |
-| **[mercadopago-webhook-guard](https://github.com/alvarojle/mercadopago-webhook-guard)** | Python, FastAPI, Redis, SQLite | HMAC signature verification, replay attack protection, pluggable idempotency stores, FastAPI dependency, and local signing CLI for Mercado Pago webhooks. |
-| **[outbox-relay-ts](https://github.com/alvarojle/outbox-relay-ts)** | TypeScript, Node.js | Lightweight Transactional Outbox worker engine with lease-based locking, exponential backoff + jitter, Dead Letter Queue (DLQ), and graceful shutdown. |
+| Repository | Package | Stack | What it solves |
+| :--- | :--- | :--- | :--- |
+| **[mercadopago-webhook-guard](https://github.com/alvarojle/mercadopago-webhook-guard)** | [PyPI](https://pypi.org/project/mercadopago-webhook-guard/) | Python, FastAPI, Redis, SQLite | HMAC signature verification, replay attack protection, pluggable idempotency stores, FastAPI dependency, and local signing CLI for Mercado Pago webhooks. |
+| **[outbox-relay-ts](https://github.com/alvarojle/outbox-relay-ts)** | [npm](https://www.npmjs.com/package/outbox-relay-ts) | TypeScript, Node.js | Lightweight Transactional Outbox worker engine with lease-based locking, exponential backoff + jitter, Dead Letter Queue (DLQ), and graceful shutdown. |
 
 ---
 
