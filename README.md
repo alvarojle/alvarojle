@@ -1,53 +1,41 @@
-# Hola, soy Álvaro León Estrella 👋
+# Alvaro Leon Estrella
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Role-Junior%20Backend%20Developer-0a192f?style=for-the-badge&labelColor=112240&color=64ffda" />
-  <img src="https://img.shields.io/badge/Location-Lima%2C%20Per%C3%BA-0a192f?style=for-the-badge&labelColor=112240&color=64ffda" />
-</p>
+Software Engineer & Technical Operations based in Lima, Peru.  
+I build backend services, payment integrations, event-driven APIs, and internal automation systems that run in production.
 
-Soy un **Desarrollador Backend** que construye APIs, servicios e integraciones para productos que viven en producción. Mantengo cerca tres preguntas fundamentales: qué regla de negocio se protege, qué contrato consume el frontend, y qué puede fallar cuando el sistema ya está productivo.
-
-Actualmente trabajo a medio tiempo en **GATO / Contigo**, y estudio Ingeniería de Sistemas en la Universidad Nacional Tecnológica de Lima Sur.
-
-<p align="left">
-  <a href="https://linkedin.com/in/aleonestrella">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:leonalvaro411@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+[Portfolio](https://alvaro-leon-portfolio.vercel.app/) | [LinkedIn](https://www.linkedin.com/in/aleonestrella/) | [Email](mailto:leonalvaro411@gmail.com)
 
 ---
 
-### 💻 Stack Tecnológico
+### Core Stack
 
-| Lenguajes & Core | Frameworks & Herramientas | Bases de Datos & Infra |
+- **Primary Focus:** Python, TypeScript, System Integration, React.js, Docker
+- **Backend & APIs:** FastAPI, NestJS, Spring Boot (Java), .NET Core, REST APIs, GraphQL, WebSockets
+- **Data & Messaging:** PostgreSQL, SQLAlchemy, Alembic, Prisma ORM, Redis (caching, locks, Pub/Sub), SQL Server
+- **Cloud, Security & Ops:** AWS (Lambda, S3, DynamoDB, EKS), Google Cloud (Vertex AI, WIF/ADC), Cloudflare Zero Trust, Linux (Debian, systemd), GitHub Actions CI/CD
+
+---
+
+### Open Source Tools
+
+| Repository | Stack | What it solves |
 | :--- | :--- | :--- |
-| 🐍 Python / ☕ Java | 🚀 FastAPI / Spring Boot | 🐘 PostgreSQL / 🔴 Redis |
-| 📘 TypeScript / JS | 🦁 NestJS | 🐋 Docker / CI-CD |
-| ⚙️ SQL | 🛠️ SQLAlchemy / Prisma | 🌐 WebSockets / REST |
+| **[mercadopago-webhook-guard](https://github.com/alvarojle/mercadopago-webhook-guard)** | Python, FastAPI, Redis, SQLite | HMAC signature verification, replay attack protection, pluggable idempotency stores, FastAPI dependency, and local signing CLI for Mercado Pago webhooks. |
+| **[outbox-relay-ts](https://github.com/alvarojle/outbox-relay-ts)** | TypeScript, Node.js | Lightweight Transactional Outbox worker engine with lease-based locking, exponential backoff + jitter, Dead Letter Queue (DLQ), and graceful shutdown. |
 
 ---
 
-### 🚀 Experiencia Destacada
+### Selected Production Experience
 
-#### **GATO / Contigo** | *Junior Backend Developer & Integrations*
-- **Sistemas Transaccionales & Pagos:** Desarrollo de pasarelas hexagonales para checkout público, suscripciones recurrentes y webhooks integrando **Mercado Pago**.
-- **ERP Contable:** Core en **Spring Boot** con RBAC por tenant, dashboards financieros, y reportes exportables.
-- **APIs & Tiempo Real:** Backend para live scores deportivos con **FastAPI**, manejo de WebSockets, notificaciones push, y pipelines de migración masiva.
-- **Automatización & Móvil:** Ecosistemas en **NestJS** y Python para productos como Pet Patrol (carrito, comunidad) y automatización por WhatsApp.
+- **Payment Gateways & Multi-Tenant ERP (Contigo):** Built the core accounting modules in Java (Spring Boot, RBAC per tenant, SQL/JDBC reporting) and a hexagonal Mercado Pago payment service in FastAPI with strict webhook idempotency, recurring subscriptions, and React/Angular checkout flows.
+- **Real-Time Sports Backend & Messaging Automation (GATO):** Maintained high-concurrency FastAPI and NestJS services (+1,000 commits on live sports pipelines with Redis locks and WebSockets), WhatsApp Cloud API outbox workers with Google Vertex AI, and Linux/Docker infrastructure behind Cloudflare Zero Trust.
 
 ---
 
-### 🏗️ Áreas de Foco
+### Verified Credentials
 
-* 🔌 **Diseño de APIs RESTful:** Contratos claros, validación robusta y endpoints predecibles.
-* 💳 **Sistemas de Pagos & ERP:** Lógica de negocio compleja, idempotencia y facturación recurrente.
-* ⚡ **Tiempo Real:** WebSockets, caché en Redis y sincronización de datos en vivo.
-
----
-
-<p align="center">
-  <i>"Construyendo el backend que hace posible la experiencia del frontend."</i>
-</p>
+- **AWS Serverless Demonstrated** (Amazon Web Services) - [Credly Badge](https://www.credly.com/badges/08423e82-e366-48ac-80bf-7970c70e352e/public_url)
+- **AWS Knowledge: Amazon EKS** (Amazon Web Services)
+- **Microsoft Applied Skills: Develop an Agent with Integrated Tools** (Microsoft)
+- **Mercado Pago Certified Developer: Checkout Pro** (MercadoPago Developers)
+- **SQL (Advanced)** | **Google Cloud: Introduction to Generative AI** | **Cambridge English: B2 First (FCE)**
